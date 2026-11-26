@@ -60,6 +60,8 @@ Original columns are never overwritten. Every cleaned version is a new column, s
 - `data/raw_data.csv`: original file, never modified
 - `clean-data.py`: the cleaning script
 - `data/cleaned_data.csv`: output, 2,500 rows x 16 columns (the 12 originals plus Units_Clean, Segment_Clean, Discount_missing, Price_missing)
+- `eda_all.py` — Runs the complete exploratory data analysis workflow.
+- `charts/` — Contains charts generated during exploratory data analysis.
 
 When loading the cleaned file, use `pd.read_csv("data/cleaned_data.csv", parse_dates=["Order_Date"])` so dates come back as dates.
 
